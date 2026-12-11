@@ -29,15 +29,23 @@ Mi objetivo es construir un perfil junior sólido, con repositorios limpios, bue
 <h2 align="center">🌌 Proyecto actual</h2>
 
 <p align="center">
-<b>StreetHunter</b> es mi TFG, desarrollado en equipo: gamificación del turismo local en Vallecas con una app Android nativa.
+<b>StreetHunter</b> es mi TFG, desarrollado en equipo: gamificación del turismo local en Vallecas con una app Android nativa. Nace en el IES Palomeras-Vallecas como proyecto de fin de ciclo DAM (TFG 2026 · Antonio Muñoz e Ignacio Villacís).
 </p>
 
 <p align="center">
-Ya implementado: autenticación con <b>Firebase Authentication</b>, mapa con <b>Google Maps</b>, ubicación del usuario, conexión con <b>Cloud Firestore</b>, gestión de puntos de interés y panel web de administración.
+En la app instalada funcionan: autenticación con <b>Firebase Authentication</b>, mapa con <b>Google Maps</b>, ubicación del usuario, conexión con <b>Cloud Firestore</b>, gestión de puntos de interés y panel web de administración.
 </p>
 
 <p align="center">
-En desarrollo: validación final de cercanía por GPS, desbloqueo real de retos tipo quiz por proximidad, sistema completo de progresión y XP, y ranking global.
+También funcionan la progresión con <b>XP y niveles</b> (100 XP por nivel; rangos Recluta Urbano → Cazador Novato → Explorador Vallecas → Hunter Pro → Leyenda Urbana), el <b>Pasaporte Vallecas</b> con 11 zonas y estampillas coleccionables, el <b>ranking global</b> y el desbloqueo de <b>retos tipo quiz por proximidad GPS</b> (al entrar en la zona del reto y acercarse a 20 m, se desbloquea el quiz).
+</p>
+
+<p align="center">
+11 retos en Vallecas, entre ellos Renfe Vallecas, IES Palomeras, Stella Maris College, Campo Rayo Vallecano, Mercado Puente de Vallecas, Monumento a las víctimas del 11M - Estación El Pozo y Parque de las Siete Tetas.
+</p>
+
+<p align="center">
+Panel web: <a href="https://streethuntervallecas.es/">streethuntervallecas.es</a>
 </p>
 
 <p align="center">
