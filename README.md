@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Nacho6002">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1400&color=00F0FF&center=true&vCenter=true&width=980&lines=Backend+%C2%B7+Bases+de+datos+%C2%B7+Linux;Java+%C2%B7+Android+%C2%B7+Firebase+%C2%B7+APIs;VoIP+%C2%B7+Asterisk+%C2%B7+Sistemas;Construyendo+proyectos+reales+durante+DAM;C%C3%B3digo+limpio+%C2%B7+estructura+clara+%C2%B7+mejora+constante" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1400&color=00F0FF&center=true&vCenter=true&width=980&lines=Backend+%C2%B7+Bases+de+datos+%C2%B7+Linux;Java+%C2%B7+Android+%C2%B7+Firebase+%C2%B7+APIs;VoIP+%C2%B7+Asterisk+%C2%B7+Sistemas;DAM+terminado+%C2%B7+UNED+en+curso;C%C3%B3digo+limpio+%C2%B7+estructura+clara+%C2%B7+mejora+constante" alt="Typing SVG" />
   </a>
 </p>
 
@@ -13,7 +13,7 @@
 <h2 align="center">⚡ Sobre mí</h2>
 
 <p align="center">
-Soy estudiante de <b>Desarrollo de Aplicaciones Multiplataforma (DAM)</b> con un perfil en crecimiento orientado a <b>backend</b>, <b>bases de datos</b>, <b>Linux</b> e <b>integración de servicios</b>.
+Soy <b>Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)</b>, titulado en junio de 2026 en el IES Palomeras Vallecas, y <b>estudiante de Ingeniería Informática en la UNED</b> desde octubre de 2026, con un perfil orientado a <b>backend</b>, <b>bases de datos</b>, <b>Linux</b> e <b>integración de servicios</b>.
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@ Me gusta trabajar sobre proyectos que tengan una base técnica clara: aplicacion
 </p>
 
 <p align="center">
-Mi objetivo es construir un perfil junior sólido, con repositorios limpios, buena documentación y proyectos que reflejen evolución real a lo largo del ciclo.
+Mi objetivo es construir un perfil junior sólido, con repositorios limpios, buena documentación y proyectos que reflejen evolución real como desarrollador.
 </p>
 
 ---
@@ -29,11 +29,19 @@ Mi objetivo es construir un perfil junior sólido, con repositorios limpios, bue
 <h2 align="center">🌌 Proyecto actual</h2>
 
 <p align="center">
-<b>StreetHunter</b> es mi TFG, desarrollado en equipo, y está enfocado en la gamificación del turismo local en Vallecas mediante una app Android nativa.
+<b>StreetHunter</b> es mi TFG, desarrollado en equipo: gamificación del turismo local en Vallecas con una app Android nativa.
 </p>
 
 <p align="center">
-Incluye una mecánica de <b>“Niebla de Guerra”</b>, validación por <b>GPS / geofencing</b>, retos tipo <b>quiz</b> y ranking global, con arquitectura apoyada en <b>Firebase Authentication</b>, <b>Cloud Firestore</b> y <b>Google Maps</b>.
+Ya implementado: autenticación con <b>Firebase Authentication</b>, mapa con <b>Google Maps</b>, ubicación del usuario, conexión con <b>Cloud Firestore</b>, gestión de puntos de interés y panel web de administración.
+</p>
+
+<p align="center">
+En desarrollo: validación final de cercanía por GPS, desbloqueo real de retos tipo quiz por proximidad, sistema completo de progresión y XP, y ranking global.
+</p>
+
+<p align="center">
+Repositorio privado, disponible bajo petición.
 </p>
 
 <p align="center">
@@ -107,7 +115,7 @@ Selección de proyectos desarrollados a lo largo de <b>DAM</b> y elegidos por se
   <table>
     <tr>
       <td align="center"><b>Formación</b></td>
-      <td align="center">Finalizando DAM y reforzando una base sólida en software, datos, Android y sistemas.</td>
+      <td align="center">Titulado en DAM (jun. 2026) y estudiante de Ingeniería Informática en la UNED. Base sólida en software, datos, Android y sistemas.</td>
     </tr>
     <tr>
       <td align="center"><b>Intereses</b></td>
